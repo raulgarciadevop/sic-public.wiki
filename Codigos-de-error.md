@@ -1,1 +1,3 @@
 * **## 01DBCOM**: Error intentando acceder a la base de datos para iniciar sesion. Puede deberse a no tener internet o a que nuestro servidor en linea este caido, pero tambien puede deberse a que usted no este corriendo un servidor local SQL. Para esto, simplemente abra su servidor con XAMPP e intente de nuevo (estara trabajando localmente).
+
+**## 02-1DBF**: Error al descargar los datos de alertas internacionales, debido a que aun no ha sido configurado en el servidor remoto.
